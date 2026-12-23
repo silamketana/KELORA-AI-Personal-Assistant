@@ -6,7 +6,7 @@
 
 KELORA is an AI-powered personal assistant designed to help students manage their academics, career development, health, fitness and personal growth.
 
-It aims to make everyday life more organized through personalized AI assistance, daily planning and learning recommendations.
+It aims to make everyday life more organized through personalized AI assistance, daily planning, research and learning recommendations.
 
 ## 🎯 Key Features
 
@@ -21,7 +21,18 @@ It aims to make everyday life more organized through personalized AI assistance,
 - 💄 Beauty and self-care recommendations.
 - 💃 Dance and hobby development.
 - 📅 Daily scheduling and reminders.
-- 📧 Productivity app integrations, where supported.
+- 📧 Productivity and communication integrations.
+
+## 🔗 App Integrations
+
+KELORA uses AbacusAI connectors to explore integrations with productivity and communication platforms.
+
+- WhatsApp – Connected
+- Gmail – Connected
+- GitHub – Connected
+- Google Calendar – Available for connection
+
+Additional integrations may be explored as the project develops.
 
 ## 🛠️ Platform & Technologies
 
@@ -30,6 +41,7 @@ It aims to make everyday life more organized through personalized AI assistance,
 - AI Agent Configuration
 - Prompt Engineering
 - Productivity Integrations
+- Automation Workflows
 
 ## 🌟 Main Objectives
 
@@ -38,6 +50,7 @@ It aims to make everyday life more organized through personalized AI assistance,
 3. Support AI project development.
 4. Discover internships and hackathon opportunities.
 5. Promote healthy habits and personal development.
+6. Improve daily productivity through AI assistance.
 
 ## 🚀 Future Improvements
 
@@ -46,6 +59,7 @@ It aims to make everyday life more organized through personalized AI assistance,
 - Improve personalized recommendations.
 - Add more productivity features.
 - Develop advanced AI workflows.
+- Explore additional app integrations.
 
 ## 📊 Project Status
 
@@ -61,4 +75,4 @@ GitHub: [silamketana](https://github.com/silamketana)
 
 ---
 
-*An AI companion to help students learn, grow and achieve more every day.* ❤️
+*An AI companion to help students learn, grow and achieve more every day.* ✨
